@@ -3,17 +3,21 @@
     <channel>
         <title>Thimble</title>
         <item>
-            <title>0.9.8</title>
-            <pubDate>Sat, 28 Nov 2026 07:07:02 -0500</pubDate>
-            <sparkle:version>24</sparkle:version>
-            <sparkle:shortVersionString>0.9.8</sparkle:shortVersionString>
+            <title>0.10.0</title>
+            <pubDate>Tue, 08 Dec 2026 08:50:17 -0500</pubDate>
+            <sparkle:version>25</sparkle:version>
+            <sparkle:shortVersionString>0.10.0</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-            <description sparkle:format="markdown"><![CDATA[## Project app icons
+            <description sparkle:format="markdown"><![CDATA[## Projects first
 
-- Projects can now carry an app icon—shown in the sidebar, Dashboard cards, and project header across Mac, iPhone, iPad, and Android, and synced automatically through your vault.
-- Choose or remove a project's icon from Project Card, or set it from the command line (`thimble projects icon`).
+- Every task has a status (Backlog, Ready, In Progress, In Review, Done, Canceled), an assignee, a priority and a type, and a project's board can group by status, by release or by heading, on the Mac and on a wide Android screen.
+- Plan releases: each project has a Releases tab, tasks belong to a release, shipping one moves its open tasks on, and the Releases page shows every project's releases on a timeline, late ones in red.
+- Home and My Work lead the sidebar, with Claude's Queue and Review beside them; Today, Upcoming and the other day lists fold into Personal.
+- Give a project a Kind and a State: the sidebar groups projects by Kind and dims paused ones.
+- See what moved: a task's History, a project's Activity tab, and This Week on Home, with who made each change.
+- Move your lists to the new fields once, with a preview of every change and one Undo. Android backups now keep docs, questions, pictures and releases too.
 ]]></description>
-            <enclosure url="https://github.com/matguitarist/thimble/releases/download/v0.9.8/Thimble-0.9.8.zip" length="11776237" type="application/octet-stream" sparkle:edSignature="Bax7lnrnRx4Gkys7fDdijn0Y4Jei1UG5On9OFhA7wqHYC56H55XIHbqjQCw+Ga/lom8DDqz2/mRpdhkRmmVXDg=="/>
+            <enclosure url="https://github.com/matguitarist/thimble/releases/download/v0.10.0/Thimble-0.10.0.zip" length="12740021" type="application/octet-stream" sparkle:edSignature="dtqejVFnXlNWQACzKJ5fj5HOBWKC2qQEt40b/x+tJCcheR8BDWg77pECNR3sYFRtqoYq4YDds70CTsNDJeOpCw=="/>
         </item>
     </channel>
 </rss>
