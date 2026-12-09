@@ -3,21 +3,20 @@
     <channel>
         <title>Thimble</title>
         <item>
-            <title>0.10.0</title>
-            <pubDate>Tue, 08 Dec 2026 08:50:17 -0500</pubDate>
-            <sparkle:version>25</sparkle:version>
-            <sparkle:shortVersionString>0.10.0</sparkle:shortVersionString>
+            <title>0.11.0</title>
+            <pubDate>Wed, 09 Dec 2026 18:07:29 -0500</pubDate>
+            <sparkle:version>26</sparkle:version>
+            <sparkle:shortVersionString>0.11.0</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-            <description sparkle:format="markdown"><![CDATA[## Projects first
+            <description sparkle:format="markdown"><![CDATA[## Project cockpit & portfolio views
 
-- Every task has a status (Backlog, Ready, In Progress, In Review, Done, Canceled), an assignee, a priority and a type, and a project's board can group by status, by release or by heading, on the Mac and on a wide Android screen.
-- Plan releases: each project has a Releases tab, tasks belong to a release, shipping one moves its open tasks on, and the Releases page shows every project's releases on a timeline, late ones in red.
-- Home and My Work lead the sidebar, with Claude's Queue and Review beside them; Today, Upcoming and the other day lists fold into Personal.
-- Give a project a Kind and a State: the sidebar groups projects by Kind and dims paused ones.
-- See what moved: a task's History, a project's Activity tab, and This Week on Home, with who made each change.
-- Move your lists to the new fields once, with a preview of every change and one Undo. Android backups now keep docs, questions, pictures and releases too.
+- **Area Portfolio Overview**: opening any Work Area now shows a card grid of all its projects with live status, platform badges, release progress bars, and counts; the sidebar shows how many projects live in each area.
+- **Unified Review Inbox**: Review now gathers open Questions across every project right above tasks waiting for review, with one-click Approve and Send Back actions inline.
+- **Live Git & GitHub cockpit**: Project Overview shows the local repo's current branch, latest semver tag (highlighting mismatches against the project card), last commit with relative time, and direct Finder and GitHub links.
+- **Kit-to-App dependency graph**: apps automatically list the shared Kits they depend on (`Uses Kits`) and kits list every app that consumes them (`Used By`), with clickable navigation and amber version-drift badges.
+- **Effort sizing & Task Templates**: open tasks include an inline Effort chip (`XS`, `S`, `M`, `L`) synced via tags across Mac, iOS, and Android, and every project menu has a **New From Template** submenu (Bug Report, Feature Story, Release Checklist).
 ]]></description>
-            <enclosure url="https://github.com/matguitarist/thimble/releases/download/v0.10.0/Thimble-0.10.0.zip" length="12740021" type="application/octet-stream" sparkle:edSignature="dtqejVFnXlNWQACzKJ5fj5HOBWKC2qQEt40b/x+tJCcheR8BDWg77pECNR3sYFRtqoYq4YDds70CTsNDJeOpCw=="/>
+            <enclosure url="https://github.com/matguitarist/thimble/releases/download/v0.11.0/Thimble-0.11.0.zip" length="13137954" type="application/octet-stream" sparkle:edSignature="OolJz1QkXSkw/lUifnKzXPHIe0hLE9agyRx5prGHoMmPKTmvz9lYRsRwv1XuG92zZZmFHIcvgYleKg6PXkqEBQ=="/>
         </item>
     </channel>
 </rss>
