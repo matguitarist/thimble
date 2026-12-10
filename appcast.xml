@@ -3,18 +3,17 @@
     <channel>
         <title>Thimble</title>
         <item>
-            <title>0.11.1</title>
-            <pubDate>Wed, 09 Dec 2026 19:29:24 -0500</pubDate>
-            <sparkle:version>27</sparkle:version>
-            <sparkle:shortVersionString>0.11.1</sparkle:shortVersionString>
+            <title>0.11.2</title>
+            <pubDate>Wed, 09 Dec 2026 19:51:08 -0500</pubDate>
+            <sparkle:version>28</sparkle:version>
+            <sparkle:shortVersionString>0.11.2</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-            <description sparkle:format="markdown"><![CDATA[## Snappier project overview & polish
+            <description sparkle:format="markdown"><![CDATA[## Much faster launch & lean Claude usage cache
 
-- **Off-main-thread Git & Kit scanning**: moved both the Git cockpit and Kit-to-App dependency graph off the main thread with an mtime-validated dependency cache and 4 KB tail-seeking on `.git/logs/HEAD`, eliminating UI stutter when switching projects.
-- **Cleaner open task cards**: hid duplicate `size:*` tag pills on open tasks since the Effort chip already displays the size (while keeping size tags available in the page filter bar).
-- **Build hygiene**: cleared all remaining Swift 6 compiler warnings.
+- **Faster app launch**: moved SyncKeeper's `sync-*.json` decode and Safety Copies folder listing off the main thread during startup, removed a duplicate initial sync call, and deferred Claude usage and daily backup checks until right after the window renders.
+- **Auto-pruning Claude usage cache**: `Claude Usage.json` now automatically clears stale streaming-deduplication caches (`marks.recent`) for session logs untouched for more than 24 hours, keeping file offsets and usage totals intact while shrinking the cache by ~90%.
 ]]></description>
-            <enclosure url="https://github.com/matguitarist/thimble/releases/download/v0.11.1/Thimble-0.11.1.zip" length="13178198" type="application/octet-stream" sparkle:edSignature="PTZ8ds2fPy7xpAlJQbiqZAPr6CHA78BBuERRNLvD95bdAzv5Oj5ZvbB4CXE02S9U6BPL5so2G3hIbeWcBdbNDQ=="/>
+            <enclosure url="https://github.com/matguitarist/thimble/releases/download/v0.11.2/Thimble-0.11.2.zip" length="13197439" type="application/octet-stream" sparkle:edSignature="dLv7BdIJ6I5WZDHhtgbCWGGZPWtehWpF2dyjKdCFQ1863UIH0KghggLhREHzLCVRCrkPs3XUY+vFehFREFOLDQ=="/>
         </item>
     </channel>
 </rss>
