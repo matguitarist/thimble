@@ -3,17 +3,16 @@
     <channel>
         <title>Thimble</title>
         <item>
-            <title>0.11.2</title>
-            <pubDate>Wed, 09 Dec 2026 19:51:08 -0500</pubDate>
-            <sparkle:version>28</sparkle:version>
-            <sparkle:shortVersionString>0.11.2</sparkle:shortVersionString>
+            <title>0.11.3</title>
+            <pubDate>Wed, 09 Dec 2026 20:08:33 -0500</pubDate>
+            <sparkle:version>29</sparkle:version>
+            <sparkle:shortVersionString>0.11.3</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-            <description sparkle:format="markdown"><![CDATA[## Much faster launch & lean Claude usage cache
+            <description sparkle:format="markdown"><![CDATA[## Instant launch & faster Dashboard
 
-- **Faster app launch**: moved SyncKeeper's `sync-*.json` decode and Safety Copies folder listing off the main thread during startup, removed a duplicate initial sync call, and deferred Claude usage and daily backup checks until right after the window renders.
-- **Auto-pruning Claude usage cache**: `Claude Usage.json` now automatically clears stale streaming-deduplication caches (`marks.recent`) for session logs untouched for more than 24 hours, keeping file offsets and usage totals intact while shrinking the cache by ~90%.
+- **Eliminated the 8–10 second launch freeze**: profiled startup and fixed a storm of ~1,400 redundant SwiftData fetches triggered before the window appeared — `AppModel.targets` now short-circuits when nothing is selected, `selectableIDs` computes `rows` once instead of twice, and `dashboardLine(of:)` / `nextRelease(of:)` read logged task counts straight from the in-memory record index instead of querying SQLite twice per project.
 ]]></description>
-            <enclosure url="https://github.com/matguitarist/thimble/releases/download/v0.11.2/Thimble-0.11.2.zip" length="13197439" type="application/octet-stream" sparkle:edSignature="dLv7BdIJ6I5WZDHhtgbCWGGZPWtehWpF2dyjKdCFQ1863UIH0KghggLhREHzLCVRCrkPs3XUY+vFehFREFOLDQ=="/>
+            <enclosure url="https://github.com/matguitarist/thimble/releases/download/v0.11.3/Thimble-0.11.3.zip" length="13203323" type="application/octet-stream" sparkle:edSignature="hlk4y5K5QJ1bzHQBQV+jZHIj0wRWTmKMo1bbU6eTvJWzUfwFiRmhnfE3JsNPF1gML0e13d815a82m+mXSe5GAg=="/>
         </item>
     </channel>
 </rss>
