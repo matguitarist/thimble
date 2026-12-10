@@ -3,20 +3,18 @@
     <channel>
         <title>Thimble</title>
         <item>
-            <title>0.11.0</title>
-            <pubDate>Wed, 09 Dec 2026 18:07:29 -0500</pubDate>
-            <sparkle:version>26</sparkle:version>
-            <sparkle:shortVersionString>0.11.0</sparkle:shortVersionString>
+            <title>0.11.1</title>
+            <pubDate>Wed, 09 Dec 2026 19:29:24 -0500</pubDate>
+            <sparkle:version>27</sparkle:version>
+            <sparkle:shortVersionString>0.11.1</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-            <description sparkle:format="markdown"><![CDATA[## Project cockpit & portfolio views
+            <description sparkle:format="markdown"><![CDATA[## Snappier project overview & polish
 
-- **Area Portfolio Overview**: opening any Work Area now shows a card grid of all its projects with live status, platform badges, release progress bars, and counts; the sidebar shows how many projects live in each area.
-- **Unified Review Inbox**: Review now gathers open Questions across every project right above tasks waiting for review, with one-click Approve and Send Back actions inline.
-- **Live Git & GitHub cockpit**: Project Overview shows the local repo's current branch, latest semver tag (highlighting mismatches against the project card), last commit with relative time, and direct Finder and GitHub links.
-- **Kit-to-App dependency graph**: apps automatically list the shared Kits they depend on (`Uses Kits`) and kits list every app that consumes them (`Used By`), with clickable navigation and amber version-drift badges.
-- **Effort sizing & Task Templates**: open tasks include an inline Effort chip (`XS`, `S`, `M`, `L`) synced via tags across Mac, iOS, and Android, and every project menu has a **New From Template** submenu (Bug Report, Feature Story, Release Checklist).
+- **Off-main-thread Git & Kit scanning**: moved both the Git cockpit and Kit-to-App dependency graph off the main thread with an mtime-validated dependency cache and 4 KB tail-seeking on `.git/logs/HEAD`, eliminating UI stutter when switching projects.
+- **Cleaner open task cards**: hid duplicate `size:*` tag pills on open tasks since the Effort chip already displays the size (while keeping size tags available in the page filter bar).
+- **Build hygiene**: cleared all remaining Swift 6 compiler warnings.
 ]]></description>
-            <enclosure url="https://github.com/matguitarist/thimble/releases/download/v0.11.0/Thimble-0.11.0.zip" length="13137954" type="application/octet-stream" sparkle:edSignature="OolJz1QkXSkw/lUifnKzXPHIe0hLE9agyRx5prGHoMmPKTmvz9lYRsRwv1XuG92zZZmFHIcvgYleKg6PXkqEBQ=="/>
+            <enclosure url="https://github.com/matguitarist/thimble/releases/download/v0.11.1/Thimble-0.11.1.zip" length="13178198" type="application/octet-stream" sparkle:edSignature="PTZ8ds2fPy7xpAlJQbiqZAPr6CHA78BBuERRNLvD95bdAzv5Oj5ZvbB4CXE02S9U6BPL5so2G3hIbeWcBdbNDQ=="/>
         </item>
     </channel>
 </rss>
