@@ -3,18 +3,17 @@
     <channel>
         <title>Thimble</title>
         <item>
-            <title>0.11.4</title>
-            <pubDate>Thu, 10 Dec 2026 07:54:49 -0500</pubDate>
-            <sparkle:version>30</sparkle:version>
-            <sparkle:shortVersionString>0.11.4</sparkle:shortVersionString>
+            <title>0.11.5</title>
+            <pubDate>Sat, 12 Dec 2026 10:19:34 -0500</pubDate>
+            <sparkle:version>31</sparkle:version>
+            <sparkle:shortVersionString>0.11.5</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-            <description sparkle:format="markdown"><![CDATA[## Steadier sync & longer commands
+            <description sparkle:format="markdown"><![CDATA[## Sidebar grouped by Area
 
-- **Sync waits for a locked Keychain**: when the Keychain is locked, sync now waits until it opens and keeps the key it already has, instead of asking for a new one.
-- **Long `thimble` commands finish**: `thimble migrate`, `pictures add` and `projects icon` can run past 30 seconds instead of timing out.
-- **Latest shared kits**: runs on AppShellKit 0.4.0, AgentKit 0.2.0, FileKit 0.3.0 and PictureKit 0.3.0.
+- **Projects grouped under their Areas**: the sidebar now shows each project directly under its Area (Active first, sorted A–Z, Archived hidden), matching how your Work and Life areas are organized.
+- **View menu toggle**: switch between **Group Sidebar by Area** and Kind grouping anytime from the **View** menu.
 ]]></description>
-            <enclosure url="https://github.com/matguitarist/thimble/releases/download/v0.11.4/Thimble-0.11.4.zip" length="13469799" type="application/octet-stream" sparkle:edSignature="xcDWcAwbNVZYeNzgVi1/5A9s2JDgMKaQkiySqOCwvtuOSgmFBUZzWHs7VmZRrXxF+4OmeQDjqYFw6azQz9syBQ=="/>
+            <enclosure url="https://github.com/matguitarist/thimble/releases/download/v0.11.5/Thimble-0.11.5.zip" length="13491414" type="application/octet-stream" sparkle:edSignature="PjfGEZiccnGLl7/mY5YfTSSZkJwgWFipudfqOE9Kvm4fXi9Xoe1rLu81fumZYZ3V2Yz/w7YAR5uj5ydcpI69BA=="/>
         </item>
     </channel>
 </rss>
