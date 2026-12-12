@@ -3,18 +3,18 @@
     <channel>
         <title>Thimble</title>
         <item>
-            <title>0.11.7</title>
-            <pubDate>Sat, 12 Dec 2026 10:38:18 -0500</pubDate>
-            <sparkle:version>33</sparkle:version>
-            <sparkle:shortVersionString>0.11.7</sparkle:shortVersionString>
+            <title>0.11.8</title>
+            <pubDate>Sat, 12 Dec 2026 10:49:07 -0500</pubDate>
+            <sparkle:version>34</sparkle:version>
+            <sparkle:shortVersionString>0.11.8</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-            <description sparkle:format="markdown"><![CDATA[## Sidebar polish & draggable project cards
+            <description sparkle:format="markdown"><![CDATA[## Empty Trash shortcut & sidebar controls
 
-- **Clean macOS titlebar**: removed the extra title text beside the window buttons while keeping the fixed scroll margin so sidebar items never overlap the traffic lights.
-- **Quick `+` button for Work areas**: click `+` next to **Work** in the sidebar to create a new Work area right away.
-- **Drag project cards to any area**: drag any project card from an Area or Home onto another Area in the sidebar (or right-click → **Move To…**) to recategorize it.
+- **Empty Trash from the sidebar**: right-click **Trash** in the sidebar to empty it directly, with a live item count shown whenever Trash isn't empty.
+- **Drag to reorder areas**: drag any area row up or down in the sidebar to reorder your Work or Life categories.
+- **On-demand Work area disclosure**: hover any Work area to reveal a disclosure chevron if you want to unfold its projects directly in the sidebar.
 ]]></description>
-            <enclosure url="https://github.com/matguitarist/thimble/releases/download/v0.11.7/Thimble-0.11.7.zip" length="13513379" type="application/octet-stream" sparkle:edSignature="dikeS4Gw7M1i2T1L8QMfAUD176wE0Pjw6HFqB6FTmo8KHDrme128ICv+aJWlUSEjlS5eslAA/yJmbJSSi/XTCA=="/>
+            <enclosure url="https://github.com/matguitarist/thimble/releases/download/v0.11.8/Thimble-0.11.8.zip" length="13543823" type="application/octet-stream" sparkle:edSignature="jpQSwGYCzQURlYq1W41VKfG0we4BQw8tH+ssv123N7w4wqRPtPegO4y7nF4elVy4zUPFvy6s2pUgfTbP1pDvBA=="/>
         </item>
     </channel>
 </rss>
